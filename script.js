@@ -24,7 +24,7 @@ document.addEventListener(`DOMContentLoaded`, function () {
     resetInterval();
   }
   function updateSlider() {
-    slider.style.transform = `translatex(-${currentSlide * 100}%)`;
+    slider.style.transform = `translateX(-${currentSlide * 100}%)`;
     dots.forEach((dot, index) => {
       dot.classList.toggle(`active`, index === currentSlide);
     });
